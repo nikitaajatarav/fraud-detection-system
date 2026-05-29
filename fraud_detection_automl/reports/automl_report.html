@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <title>Fraud Detection AutoML Report</title>
+  <style>
+    body  { font-family: Arial, sans-serif; margin: 40px; color: #222; }
+    h1    { color: #1a237e; }
+    h2    { color: #283593; border-bottom: 1px solid #ccc; padding-bottom: 4px; }
+    table { border-collapse: collapse; width: 100%; margin-bottom: 20px; }
+    th, td{ border: 1px solid #bbb; padding: 6px 12px; text-align: left; }
+    th    { background: #e8eaf6; }
+    .badge{ background:#1a237e; color:#fff; padding:2px 8px; border-radius:4px; }
+  </style>
+</head>
+<body>
+  <h1>🔍 Fraud Detection AutoML — Summary Report</h1>
+  <p>Generated: 2026-05-13 15:49:41</p>
+
+  <h2>Best Model</h2>
+  <p><span class="badge">LogisticRegression</span></p>
+
+  <h2>Test Set Metrics</h2>
+  <table>
+    <tr><th>Metric</th><th>Value</th></tr>
+    <tr><td>roc_auc</td><td><b>1.0</b></td></tr><tr><td>avg_precision</td><td><b>1.0</b></td></tr><tr><td>threshold</td><td><b>0.1</b></td></tr><tr><td>accuracy</td><td><b>1.0</b></td></tr><tr><td>precision</td><td><b>1.0</b></td></tr><tr><td>recall</td><td><b>1.0</b></td></tr><tr><td>f1</td><td><b>1.0</b></td></tr>
+  </table>
+
+  <h2>AutoML Leaderboard</h2>
+  <table border="1" class="dataframe table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model</th>
+      <th>cv_score</th>
+      <th>train_time</th>
+      <th>val_accuracy</th>
+      <th>val_precision</th>
+      <th>val_recall</th>
+      <th>val_f1</th>
+      <th>val_roc_auc</th>
+      <th>val_avg_precision</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>LogisticRegression</td>
+      <td>0.9999</td>
+      <td>19.34</td>
+      <td>1.000</td>
+      <td>1.0000</td>
+      <td>1.0</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+    </tr>
+    <tr>
+      <td>RandomForest</td>
+      <td>1.0000</td>
+      <td>144.17</td>
+      <td>1.000</td>
+      <td>1.0000</td>
+      <td>1.0</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+    </tr>
+    <tr>
+      <td>GradientBoosting</td>
+      <td>1.0000</td>
+      <td>554.34</td>
+      <td>1.000</td>
+      <td>1.0000</td>
+      <td>1.0</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+    </tr>
+    <tr>
+      <td>XGBoost</td>
+      <td>1.0000</td>
+      <td>27.09</td>
+      <td>0.998</td>
+      <td>1.0000</td>
+      <td>0.9</td>
+      <td>0.9474</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+    </tr>
+    <tr>
+      <td>SVM</td>
+      <td>1.0000</td>
+      <td>9.58</td>
+      <td>0.998</td>
+      <td>1.0000</td>
+      <td>0.9</td>
+      <td>0.9474</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+    </tr>
+    <tr>
+      <td>DecisionTree</td>
+      <td>0.9887</td>
+      <td>18.27</td>
+      <td>0.984</td>
+      <td>0.5625</td>
+      <td>0.9</td>
+      <td>0.6923</td>
+      <td>0.9429</td>
+      <td>0.5082</td>
+    </tr>
+  </tbody>
+</table>
+
+  <h2>Visualisations</h2>
+  <div style="margin:10px 0;"><p><b>confusion_matrix_LogisticRegression.png</b></p><img src="C:\Users\HP\OneDrive\Desktop\project\fraud-detection-system\fraud_detection_automl\reports\confusion_matrix_LogisticRegression.png" style="max-width:700px;"/></div><div style="margin:10px 0;"><p><b>roc_curve_LogisticRegression.png</b></p><img src="C:\Users\HP\OneDrive\Desktop\project\fraud-detection-system\fraud_detection_automl\reports\roc_curve_LogisticRegression.png" style="max-width:700px;"/></div><div style="margin:10px 0;"><p><b>pr_curve_LogisticRegression.png</b></p><img src="C:\Users\HP\OneDrive\Desktop\project\fraud-detection-system\fraud_detection_automl\reports\pr_curve_LogisticRegression.png" style="max-width:700px;"/></div><div style="margin:10px 0;"><p><b>score_distribution_LogisticRegression.png</b></p><img src="C:\Users\HP\OneDrive\Desktop\project\fraud-detection-system\fraud_detection_automl\reports\score_distribution_LogisticRegression.png" style="max-width:700px;"/></div><div style="margin:10px 0;"><p><b>automl_leaderboard.png</b></p><img src="C:\Users\HP\OneDrive\Desktop\project\fraud-detection-system\fraud_detection_automl\reports\automl_leaderboard.png" style="max-width:700px;"/></div>
+</body>
+</html>

@@ -1,0 +1,18 @@
+2026-05-13 15:48:22 | INFO     | evaluator | Optimal threshold (max f1): 0.10  (score=1.0000)
+2026-05-13 15:48:22 | INFO     | evaluator | Test evaluation complete:
+2026-05-13 15:48:22 | INFO     | evaluator |   roc_auc            1.0
+2026-05-13 15:48:22 | INFO     | evaluator |   avg_precision      1.0
+2026-05-13 15:48:22 | INFO     | evaluator |   threshold          0.1
+2026-05-13 15:48:22 | INFO     | evaluator |   accuracy           1.0
+2026-05-13 15:48:22 | INFO     | evaluator |   precision          1.0
+2026-05-13 15:48:22 | INFO     | evaluator |   recall             1.0
+2026-05-13 15:48:22 | INFO     | evaluator |   f1                 1.0
+2026-05-13 15:49:40 | INFO     | evaluator | Optimal threshold (max f1): 0.10  (score=1.0000)
+2026-05-13 15:49:40 | INFO     | evaluator | Test evaluation complete:
+2026-05-13 15:49:40 | INFO     | evaluator |   roc_auc            1.0
+2026-05-13 15:49:40 | INFO     | evaluator |   avg_precision      1.0
+2026-05-13 15:49:40 | INFO     | evaluator |   threshold          0.1
+2026-05-13 15:49:40 | INFO     | evaluator |   accuracy           1.0
+2026-05-13 15:49:40 | INFO     | evaluator |   precision          1.0
+2026-05-13 15:49:40 | INFO     | evaluator |   recall             1.0
+2026-05-13 15:49:40 | INFO     | evaluator |   f1                 1.0

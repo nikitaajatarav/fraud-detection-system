@@ -1,0 +1,40 @@
+2026-05-13 15:31:27 | INFO     | pipeline | STEP 1 — Data Ingestion
+2026-05-13 15:31:27 | INFO     | pipeline | Generated synthetic dataset  shape=(5000, 31)
+2026-05-13 15:31:27 | INFO     | pipeline | STEP 2 — Preprocessing
+2026-05-13 15:31:28 | INFO     | pipeline | STEP 3 — Anomaly Detection Baseline (Isolation Forest)
+2026-05-13 15:31:28 | INFO     | pipeline | Isolation Forest F1 (unsupervised): 0.3333
+2026-05-13 15:31:28 | INFO     | pipeline | STEP 4 — AutoML (strategy=random)
+2026-05-13 15:36:43 | INFO     | pipeline | ============================================================
+2026-05-13 15:36:43 | INFO     | pipeline | STEP 1 - Data Ingestion
+2026-05-13 15:36:43 | INFO     | pipeline | ============================================================
+2026-05-13 15:36:44 | INFO     | pipeline | Generated synthetic dataset  shape=(5000, 31)
+2026-05-13 15:36:44 | INFO     | pipeline | ============================================================
+2026-05-13 15:36:44 | INFO     | pipeline | STEP 2 - Preprocessing
+2026-05-13 15:36:44 | INFO     | pipeline | ============================================================
+2026-05-13 15:36:45 | INFO     | pipeline | ============================================================
+2026-05-13 15:36:45 | INFO     | pipeline | STEP 3 - Anomaly Detection Baseline (Isolation Forest)
+2026-05-13 15:36:45 | INFO     | pipeline | ============================================================
+2026-05-13 15:36:46 | INFO     | pipeline | Isolation Forest F1 (unsupervised): 0.3333
+2026-05-13 15:36:46 | INFO     | pipeline | ============================================================
+2026-05-13 15:36:46 | INFO     | pipeline | STEP 4 - AutoML (strategy=random)
+2026-05-13 15:36:46 | INFO     | pipeline | ============================================================
+2026-05-13 15:48:22 | INFO     | pipeline | STEP 5 — Threshold Tuning
+2026-05-13 15:48:22 | INFO     | pipeline | STEP 6 — Final Test Evaluation
+2026-05-13 15:48:22 | INFO     | pipeline | STEP 7 — Visualisations
+2026-05-13 15:48:25 | INFO     | pipeline | STEP 8 — Saving Artefacts
+2026-05-13 15:48:26 | INFO     | pipeline | STEP 9 — Generating Report
+2026-05-13 15:49:39 | INFO     | pipeline | ============================================================
+2026-05-13 15:49:39 | INFO     | pipeline | STEP 5 - Threshold Tuning
+2026-05-13 15:49:39 | INFO     | pipeline | ============================================================
+2026-05-13 15:49:40 | INFO     | pipeline | ============================================================
+2026-05-13 15:49:40 | INFO     | pipeline | STEP 6 - Final Test Evaluation
+2026-05-13 15:49:40 | INFO     | pipeline | ============================================================
+2026-05-13 15:49:40 | INFO     | pipeline | ============================================================
+2026-05-13 15:49:40 | INFO     | pipeline | STEP 7 - Visualisations
+2026-05-13 15:49:40 | INFO     | pipeline | ============================================================
+2026-05-13 15:49:41 | INFO     | pipeline | ============================================================
+2026-05-13 15:49:41 | INFO     | pipeline | STEP 8 - Saving Artefacts
+2026-05-13 15:49:41 | INFO     | pipeline | ============================================================
+2026-05-13 15:49:41 | INFO     | pipeline | ============================================================
+2026-05-13 15:49:41 | INFO     | pipeline | STEP 9 - Generating Report
+2026-05-13 15:49:41 | INFO     | pipeline | ============================================================

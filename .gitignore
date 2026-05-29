@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Models (large binary files)
+models/*.joblib
+
+# Data (can be regenerated)
+data/*.csv
+
+# Logs
+logs/*.log
+logs/*.jsonl
+
+# Reports (can be regenerated)
+reports/*.png
+reports/*.html
+
+# Streamlit
+.streamlit/credentials.toml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kiro
+.kiro/

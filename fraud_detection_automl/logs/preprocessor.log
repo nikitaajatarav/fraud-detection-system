@@ -1,0 +1,10 @@
+2026-05-13 15:31:27 | INFO     | preprocessor | Starting preprocessing pipeline …
+2026-05-13 15:31:27 | INFO     | preprocessor | Split sizes — train=3500  val=500  test=1000
+2026-05-13 15:31:27 | INFO     | preprocessor | Scaling applied: standard
+2026-05-13 15:31:28 | INFO     | preprocessor | SMOTE applied — resampled train size=6860  fraud=3430
+2026-05-13 15:31:28 | INFO     | preprocessor | Preprocessing complete.
+2026-05-13 15:36:44 | INFO     | preprocessor | Starting preprocessing pipeline …
+2026-05-13 15:36:44 | INFO     | preprocessor | Split sizes — train=3500  val=500  test=1000
+2026-05-13 15:36:44 | INFO     | preprocessor | Scaling applied: standard
+2026-05-13 15:36:45 | INFO     | preprocessor | SMOTE applied — resampled train size=6860  fraud=3430
+2026-05-13 15:36:45 | INFO     | preprocessor | Preprocessing complete.

@@ -1,0 +1,34 @@
+2026-05-13 15:31:28 | INFO     | automl | AutoML started — strategy=random  candidates=6
+2026-05-13 15:31:32 | INFO     | automl | [LogisticRegression] Best CV f1 = 0.9999 | params = {'solver': 'lbfgs', 'penalty': 'l2', 'C': 10}
+2026-05-13 15:31:32 | INFO     | automl | [LogisticRegression] val_f1=1.0000  val_roc_auc=1.0000  time=3.8s
+2026-05-13 15:31:38 | INFO     | automl | [DecisionTree] Best CV f1 = 0.9887 | params = {'min_samples_split': 2, 'max_depth': 10, 'criterion': 'entropy'}
+2026-05-13 15:31:38 | INFO     | automl | [DecisionTree] val_f1=0.6923  val_roc_auc=0.9429  time=6.4s
+2026-05-13 15:33:29 | INFO     | automl | [RandomForest] Best CV f1 = 1.0000 | params = {'n_estimators': 300, 'max_features': 'sqrt', 'max_depth': 10}
+2026-05-13 15:33:29 | INFO     | automl | [RandomForest] val_f1=1.0000  val_roc_auc=1.0000  time=110.8s
+2026-05-13 15:36:46 | INFO     | automl | AutoML started — strategy=random  candidates=6
+2026-05-13 15:36:47 | INFO     | automl | --- Training: LogisticRegression ---
+2026-05-13 15:37:06 | INFO     | automl | [LogisticRegression] Best CV f1 = 0.9999 | params = {'solver': 'lbfgs', 'penalty': 'l2', 'C': 10}
+2026-05-13 15:37:06 | INFO     | automl | [LogisticRegression] val_f1=1.0000  val_roc_auc=1.0000  time=19.3s
+2026-05-13 15:37:06 | INFO     | automl | --- Training: DecisionTree ---
+2026-05-13 15:37:24 | INFO     | automl | [DecisionTree] Best CV f1 = 0.9887 | params = {'min_samples_split': 2, 'max_depth': 10, 'criterion': 'entropy'}
+2026-05-13 15:37:24 | INFO     | automl | [DecisionTree] val_f1=0.6923  val_roc_auc=0.9429  time=18.3s
+2026-05-13 15:37:24 | INFO     | automl | --- Training: RandomForest ---
+2026-05-13 15:39:48 | INFO     | automl | [RandomForest] Best CV f1 = 1.0000 | params = {'n_estimators': 300, 'max_features': 'sqrt', 'max_depth': 10}
+2026-05-13 15:39:48 | INFO     | automl | [RandomForest] val_f1=1.0000  val_roc_auc=1.0000  time=144.2s
+2026-05-13 15:39:48 | INFO     | automl | --- Training: GradientBoosting ---
+2026-05-13 15:44:07 | INFO     | automl | [GradientBoosting] Best CV f1 = 1.0000 | params = {'subsample': 1.0, 'n_estimators': 200, 'max_depth': 3, 'learning_rate': 0.1}
+2026-05-13 15:44:07 | INFO     | automl | [GradientBoosting] val_f1=1.0000  val_roc_auc=1.0000  time=638.2s
+2026-05-13 15:47:59 | INFO     | automl | [XGBoost] Best CV f1 = 1.0000 | params = {'subsample': 0.8, 'scale_pos_weight': 1, 'n_estimators': 200, 'max_depth': 5, 'learning_rate': 0.1, 'colsample_bytree': 0.8}
+2026-05-13 15:47:59 | INFO     | automl | [XGBoost] val_f1=0.9474  val_roc_auc=1.0000  time=231.7s
+2026-05-13 15:48:21 | INFO     | automl | [SVM] Best CV f1 = 1.0000 | params = {'kernel': 'linear', 'gamma': 'scale', 'C': 0.1}
+2026-05-13 15:48:21 | INFO     | automl | [SVM] val_f1=0.9474  val_roc_auc=1.0000  time=22.5s
+2026-05-13 15:48:21 | INFO     | automl | AutoML complete. Best model: LogisticRegression  (val_f1=1.0000)
+2026-05-13 15:49:03 | INFO     | automl | [GradientBoosting] Best CV f1 = 1.0000 | params = {'subsample': 1.0, 'n_estimators': 200, 'max_depth': 3, 'learning_rate': 0.1}
+2026-05-13 15:49:03 | INFO     | automl | [GradientBoosting] val_f1=1.0000  val_roc_auc=1.0000  time=554.3s
+2026-05-13 15:49:03 | INFO     | automl | --- Training: XGBoost ---
+2026-05-13 15:49:30 | INFO     | automl | [XGBoost] Best CV f1 = 1.0000 | params = {'subsample': 0.8, 'scale_pos_weight': 1, 'n_estimators': 200, 'max_depth': 5, 'learning_rate': 0.1, 'colsample_bytree': 0.8}
+2026-05-13 15:49:30 | INFO     | automl | [XGBoost] val_f1=0.9474  val_roc_auc=1.0000  time=27.1s
+2026-05-13 15:49:30 | INFO     | automl | --- Training: SVM ---
+2026-05-13 15:49:39 | INFO     | automl | [SVM] Best CV f1 = 1.0000 | params = {'kernel': 'linear', 'gamma': 'scale', 'C': 0.1}
+2026-05-13 15:49:39 | INFO     | automl | [SVM] val_f1=0.9474  val_roc_auc=1.0000  time=9.6s
+2026-05-13 15:49:39 | INFO     | automl | AutoML complete. Best model: LogisticRegression  (val_f1=1.0000)
